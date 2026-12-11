@@ -1,0 +1,55 @@
+/* Colour palette: https://coolors.co/palette/054a91-3e7cb1-81a4cd-dbe4ee */
+
+body {
+  font-family: Arial;
+  margin: 30px;
+  background-color: #054a91;
+}
+
+header {
+  color: #dbe4ee;
+  text-align: center;
+  padding: 20px;
+}
+
+h2 {
+  color: #dbe4ee;
+}
+
+table {
+  width: 100%;
+  background-color: #81a4cd;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #81a4cd;
+  color: black;
+}
+
+th,
+td {
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+form {
+  background-color: #81a4cd;
+  padding: 20px;
+}
+
+input {
+  width: 95%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+button {
+  background-color: #3e505b;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+}
