@@ -18,7 +18,7 @@ RxRefillTrack includes:
 3. A form where pharmacy employees can enter a paitent name, medication and refill date (in progress).
 4. A Simple design that makes information easy to read.
 
-Note: The prescription form is currently a prototye. It does not add new prescriptions to the table.
+Note: The prescription form is currently a prototype. It does not add new prescriptions to the table.
 
 # How to Run the Project?
 
